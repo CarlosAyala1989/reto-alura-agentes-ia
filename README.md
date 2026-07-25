@@ -110,3 +110,4 @@ data/demo/           Documentos de ejemplo
 - La carga acepta únicamente extensiones declaradas y limita el tamaño antes de procesar.
 - El HTML se convierte a texto y no se renderiza como HTML en la interfaz.
 - El prompt impone respuestas basadas en contexto y declara cuando no existe evidencia suficiente. Para producción conviene añadir autenticación corporativa, antivirus y control de acceso por documento.
+- `xlsx` mantiene un aviso de seguridad conocido sin versión corregida publicada en npm; el proyecto limita tamaño y formatos, pero en producción conviene aislar el procesamiento de planillas no confiables.
