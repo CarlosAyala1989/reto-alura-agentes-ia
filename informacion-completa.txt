@@ -1,0 +1,198 @@
+Lo que se tiene que hacer:
+
+
+En este proyecto trabajaremos en la construcción de un agente de IA enfocado en responder preguntas de los colaboradores de una empresa hipotética con relación a diversos documentos pertinentes en el contexto de esta organización. Reiteramos que es un agente abierto a cualquier colaborador de la empresa, por lo que no es necesario restringir su acceso.
+
+Pensando en los documentos, podemos lidiar con diversos formatos y contextos. Los formatos de documento que podemos considerar más comunes son: PDF, Word, Excel, PowerPoint, Markdown, CSV, JSON e HTML.
+
+Al pensar en los posibles contextos, tenemos diversas categorías a considerar. No te asustes con la lista, es solo una sugerencia y referencia para aplicar en tu proyecto:
+
+Recursos Humanos (políticas, beneficios, onboarding)
+
+Financiero y Contable (estado de resultados, balances, políticas de gastos)
+
+Operacional (procesos, procedimientos, manuales técnicos)
+
+Estratégico (planes, roadmaps)
+
+Legal y Compliance (contratos, normativas de privacidad/protección de datos)
+
+Marketing y Comercial (pitch decks, tablas de precios)
+
+Datos y Sistemas (planillas, bases de clientes, APIs)
+
+Investigación y Desarrollo (market research, casos de negocio)
+
+Calidad (auditorías, planes correctivos)
+
+Comunicación Interna (comunicados, minutas, newsletters)
+
+Este es nuestro desafío para aplicar los conocimientos de Inteligencia Artificial que estudiamos aquí en Alura.
+
+Objetivo
+Desarrollar un agente de inteligencia artificial corporativo, accesible para todos los colaboradores, capaz de responder preguntas con base en documentos internos de la empresa.
+
+El agente debe comprender y procesar múltiples formatos de archivo (PDF, Word, Excel, PowerPoint, Markdown, CSV, JSON e HTML) y cubrir diferentes dominios organizacionales —desde RH y finanzas hasta el área jurídica, operacional y estratégica— funcionando como una base de conocimiento conversacional, centralizada y siempre disponible.
+
+Requisitos
+Colocar el proyecto en un repositorio público en GitHub;
+
+Realizar el despliegue (deploy) del agente en la nube de Oracle, conocida como OCI o Oracle Cloud Infrastructure. Se debe utilizar al menos un servicio de OCI en el desafío;
+
+Insertar en el README del proyecto una imagen o video del agente ejecutándose en la nube; es decir, en un servicio en línea de hospedaje/ejecución de proyectos de tecnología.
+
+
+
+Sugerencias de temas
+Pensando en la descripción del desafío, te traemos aquí una lista con sugerencias de diferentes temas y contextos para que puedas aplicar tu aprendizaje en problemas y casos específicos. Y claro, poder generar los documentos de acuerdo con cada problema:
+
+Tienda en línea / e-commerce
+Documentación sugerida:
+
+Política de privacidad
+
+Política de reembolso y devoluciones
+
+Preguntas frecuentes (FAQ)
+
+Guía de envíos y entregas
+
+Términos y condiciones
+
+SaaS / plataforma digital
+Documentación sugerida:
+
+Base de conocimiento del producto
+
+FAQ de soporte
+
+Política de privacidad
+
+Planes y precios
+
+Términos de uso
+
+Empresa de logística / envios
+Documentación sugerida:
+
+Política de envíos
+
+Procedimiento de rastreo de pedidos
+
+Política de reembolsos y siniestros
+
+Preguntas frecuentes (FAQ)
+
+Proceso de reclamaciones y atención al cliente
+
+Clínica de salud / consultorio médico
+Documentación sugerida:
+
+Política de privacidad de datos del paciente
+
+Preguntas frecuentes sobre citas y agendamientos
+
+Política de cancelaciones y reprogramación
+
+Guía de convenios y coberturas médicas
+
+Instrucciones pre y post-consulta
+
+Plataforma educativa / escuela en línea
+Documentación sugerida:
+
+Reglamento del estudiante
+
+Política de reembolso de matrículas
+
+Preguntas frecuentes sobre cursos y certificados
+
+Guía de uso de la plataforma
+
+Programa de becas y afiliados
+
+Fintech / banco digital
+Documentación sugerida:
+
+Política de privacidad y protección de datos
+
+Términos y condiciones de uso
+
+Preguntas frecuentes sobre transacciones y límites
+
+Política de seguridad y prevención de fraudes
+
+Tarifas y comisiones del servicio
+
+Nota: Recuerda que este proyecto es tuyo y puedes personalizarlo como desees. Además, aquí te dejamos opciones de temas y contextos para utilizar. Con la ayuda de la IA, puedes generar rápidamente estos documentos con datos e información ficticia.
+
+
+Crea la documentos para tu Challenge
+Genera la documentación de tu agente inteligente, aqui compartimos algunas sugerencias que puedes utilizar como base. Además, con ayuda de la IA podrás generarlos rápidamente.
+
+1. Tienda Online / E-commerce
+Documentación sugerida
+Política de privacidad
+Política de reembolso y devoluciones
+Preguntas frecuentes (FAQ)
+Guía de envíos y entregas
+Términos y condiciones
+2. SaaS / Plataforma Digital
+Documentación sugerida
+Base de conocimiento del producto
+FAQ de soporte
+Política de privacidad
+Planes y precios
+Términos de uso
+3. Empresa de Logística / Envíos
+Documentación sugerida
+Política de envíos
+Procedimiento de rastreo de pedidos
+Política de reembolsos y siniestros
+Preguntas frecuentes
+Proceso de reclamos y atención al cliente
+4. Clínica de Salud / Consultorio Médico
+Documentación sugerida
+Política de privacidad de datos del paciente
+Preguntas frecuentes sobre consultas y turnos
+Política de cancelaciones y reagendamiento
+Guía de convenios y coberturas médicas
+Instrucciones pre y post consulta
+5. Plataforma Educativa / Escuela Online
+Documentación sugerida
+Reglamento del estudiante
+Política de reembolso de matrículas
+Preguntas frecuentes sobre cursos y certificados
+Guía de uso de la plataforma
+Programa de becas y afiliados
+6. Fintech / Banco Digital
+Documentación sugerida
+Política de privacidad y protección de datos
+Términos y condiciones de uso
+Preguntas frecuentes sobre transacciones y límites
+Política de seguridad y prevención de fraudes
+Tarifas y comisiones del servicio
+Recomendación
+Recuerda que este proyecto es tuyo y puedes personalizarlo como quieras. La elección del documento es completamente libre y puedes adaptarla al contexto que más te interese. No te limites a estas opciones. Puedes utilizar cualquier documento en formato PDF o CSV que permita a tu agente responder preguntas relevantes. Lo más importante es que el proyecto resuelva un problema real y demuestre tu capacidad para construir una solución funcional utilizando inteligencia artificial.
+
+
+
+Entregables del Challenge Alura Agente
+Para completar correctamente el desafío, tu entrega debe incluir los siguientes elementos:
+
+Repositorio en GitHub
+Un repositorio público en GitHub con el código fuente de tu proyecto.
+Un historial de commits que refleje el desarrollo del proyecto.
+Una estructura organizada y fácil de comprender.
+Documentación (README)
+Tu repositorio debe incluir un archivo README que contenga:
+
+Una descripción general del proyecto.
+La arquitectura de la solución implementada.
+Las tecnologías y herramientas utilizadas.
+Instrucciones para ejecutar el proyecto.
+Ejemplos de preguntas que el agente puede responder.
+Ejemplos de respuestas generadas por el agente.
+Agente Inteligente Funcional
+Un agente de inteligencia artificial capaz de responder preguntas basadas en el contenido de un documento (PDF o CSV).
+Código para leer y procesar el documento utilizado como fuente de información.
