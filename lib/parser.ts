@@ -2,7 +2,7 @@ import { extname } from "node:path";
 import JSZip from "jszip";
 import { XMLParser } from "fast-xml-parser";
 import mammoth from "mammoth";
-import pdfParse from "pdf-parse";
+import { PDFParse } from "pdf-parse";
 import * as XLSX from "xlsx";
 
 export const SUPPORTED_EXTENSIONS = ["pdf", "docx", "xlsx", "xls", "pptx", "md", "markdown", "csv", "json", "html", "htm"] as const;
@@ -54,8 +54,13 @@ export async function extractText(fileName: string, buffer: Buffer) {
 
   switch (extension) {
     case "pdf": {
-      const result = await pdfParse(buffer);
-      return result.text;
+      const parser = new PDFParse({ data: buffer });
+      try {
+        const result = await parser.getText();
+        return result.text;
+      } finally {
+        await parser.destroy();
+      }
     }
     case "docx": {
       const result = await mammoth.extractRawText({ buffer });

@@ -1,0 +1,40 @@
+{
+  "producto": "NexoFlow API",
+  "version": "v2",
+  "base_url": "https://api.nexo.example/v2",
+  "autenticacion": {
+    "metodo": "Bearer token",
+    "cabecera": "Authorization: Bearer <token>",
+    "recomendacion": "Guardar el token en un gestor de secretos y rotarlo cada 90 dias"
+  },
+  "limites_por_plan": {
+    "Starter": {"solicitudes_por_minuto": 60, "tamano_maximo_mb": 5},
+    "Growth": {"solicitudes_por_minuto": 300, "tamano_maximo_mb": 25},
+    "Enterprise": {"solicitudes_por_minuto": 1000, "tamano_maximo_mb": 100}
+  },
+  "endpoints": [
+    {"metodo": "GET", "ruta": "/documents", "uso": "Lista documentos visibles para el espacio de trabajo"},
+    {"metodo": "POST", "ruta": "/documents", "uso": "Carga un documento y crea fragmentos indexables"},
+    {"metodo": "POST", "ruta": "/chat/completions", "uso": "Genera una respuesta con fuentes"},
+    {"metodo": "GET", "ruta": "/usage", "uso": "Consulta consumo mensual y límites"}
+  ],
+  "webhooks": {
+    "document.processed": "El documento terminó de procesarse",
+    "document.failed": "El documento no pudo ser indexado",
+    "usage.threshold": "El consumo alcanzó 80% del límite mensual",
+    "reintentos": "3 intentos con backoff exponencial; luego se registra el evento como fallido"
+  },
+  "roles": {
+    "owner": "Administra facturación, miembros y configuración",
+    "editor": "Carga y actualiza documentos",
+    "viewer": "Consulta documentos y conversaciones",
+    "auditor": "Consulta registros de auditoría sin editar contenido"
+  },
+  "codigos_error": {
+    "400": "Solicitud inválida",
+    "401": "Token ausente o inválido",
+    "403": "El rol no permite la operación",
+    "429": "Límite de solicitudes superado",
+    "503": "Servicio temporalmente no disponible"
+  }
+}

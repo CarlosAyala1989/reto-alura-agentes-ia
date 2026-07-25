@@ -10,7 +10,7 @@ Nexo es un agente de IA para colaboradores que responde preguntas usando documen
 - Extrae texto en el servidor, lo divide en fragmentos y recupera los pasajes más relevantes para cada pregunta.
 - Usa DeepSeek mediante una llamada server-side compatible con `/chat/completions`; la clave nunca llega al navegador.
 - Guarda documentos, fragmentos e historial de conversaciones en MariaDB/MySQL. Si se configura `STORAGE_MODE=memory`, funciona como demo local sin base de datos.
-- Incluye categorías para Recursos Humanos, Finanzas, Operaciones, Legal y Compliance, Estrategia, Marketing y Comercial, Datos y Sistemas, Calidad y Comunicación Interna.
+- Incluye categorías para Recursos Humanos, Finanzas, Operaciones, Legal y Compliance, Estrategia, Investigación y Desarrollo, Marketing y Comercial, Datos y Sistemas, Calidad y Comunicación Interna.
 - Incluye `/api/health`, validación de extensiones, límite de tamaño y fallback extractivo cuando no se configura la API.
 
 ## Arquitectura
@@ -65,6 +65,23 @@ La recuperación está desacoplada del proveedor de IA: `lib/retrieval.ts` busca
    - ¿Cuántos días de vacaciones tiene un colaborador?
    - ¿Cómo solicito un reembolso?
    - ¿Qué hago ante una exposición de credenciales?
+
+### Base de conocimiento completa
+
+La base ampliada está en [`data/knowledge-base/`](data/knowledge-base/) y empaquetada para descargar en [`data/nexo-base-conocimiento.zip`](data/nexo-base-conocimiento.zip). Contiene 11 documentos coherentes en los ocho formatos del desafío y cubre todas las áreas organizacionales solicitadas.
+
+Con el servidor local levantado puedes cargarla completa con:
+
+```bash
+npm run knowledge:seed
+```
+
+Si necesitas regenerar los archivos binarios o el ZIP:
+
+```bash
+npm run knowledge:generate
+npm run knowledge:package
+```
 
 ## Variables de entorno
 

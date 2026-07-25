@@ -4,6 +4,7 @@ export type DocumentCategory =
   | "Operaciones"
   | "Legal y Compliance"
   | "Estrategia"
+  | "Investigación y Desarrollo"
   | "Marketing y Comercial"
   | "Datos y Sistemas"
   | "Calidad"
@@ -16,6 +17,7 @@ export const DOCUMENT_CATEGORIES: DocumentCategory[] = [
   "Operaciones",
   "Legal y Compliance",
   "Estrategia",
+  "Investigación y Desarrollo",
   "Marketing y Comercial",
   "Datos y Sistemas",
   "Calidad",

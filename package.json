@@ -8,7 +8,11 @@
     "start": "next start",
     "lint": "next lint",
     "db:init": "node scripts/init-db.mjs",
-    "test:parser": "tsx scripts/test-parser.ts"
+    "test:parser": "tsx scripts/test-parser.ts",
+    "test:knowledge": "node --import tsx/esm scripts/test-knowledge-base.mjs",
+    "knowledge:generate": "node scripts/create-knowledge-base.mjs",
+    "knowledge:seed": "node scripts/seed-knowledge-base.mjs",
+    "knowledge:package": "node scripts/package-knowledge-base.mjs"
   },
   "dependencies": {
     "@types/node": "^22.10.2",
@@ -22,12 +26,13 @@
     "mammoth": "^1.9.0",
     "mysql2": "^3.12.0",
     "next": "^16.2.11",
-    "pdf-parse": "^1.1.1",
+    "pdf-parse": "^2.4.5",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "xlsx": "^0.18.5"
   },
   "devDependencies": {
+    "pdfkit": "^0.19.1",
     "tsx": "^4.19.2",
     "typescript": "^5.7.2"
   },

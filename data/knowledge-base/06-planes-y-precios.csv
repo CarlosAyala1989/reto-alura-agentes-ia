@@ -1,0 +1,11 @@
+plan,precio_mensual_usd,eventos_incluidos_mes,usuarios_incluidos,retencion_dias,soporte,sso,exportacion_auditoria,prueba_dias,descuento_anual
+Starter,29,5000,3,30,email,no,no,14,10%
+Growth,99,50000,15,180,email_prioritario,no,si,14,15%
+Enterprise,personalizado,500000,ilimitados,730,24x7_p1,si,si,14,negociable
+
+concepto,starter,growth,enterprise
+fuentes_de_conocimiento,10,100,ilimitadas
+limite_api_por_minuto,60,300,1000
+integraciones,3,15,personalizadas
+retencion_de_logs_dias,30,180,730
+acompanamiento_de_implementacion,no,opcional,incluido
